@@ -1,0 +1,12 @@
+name: srikanth  ##name
+on: workflow_dispatch ##events 
+jobs:
+  first-part:
+    runs-on: ubuntu-latest
+    steps:
+      - name: first-run
+        run: ls;
+             echo "sri";
+      - name: second-run
+        run: echo "reddy"
+      
